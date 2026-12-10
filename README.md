@@ -2,7 +2,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mwangisthuo310-arch&label=Profile%20views&color=0e75b6&style=flat" alt="mwangisthuo310-arch" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mwangisthuo310-arch" alt="peternjogu34" /></a> </p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mwangisthuo310-arch" alt="mwangisthuo310-arch" /></a> </p>
 
 <p align="left"> <a href="https://twitter.com/symonne" target="blank"><img src="https://img.shields.io/twitter/follow/symonne?logo=twitter&style=for-the-badge" alt="symonne" /></a> </p>
 
@@ -18,4 +18,4 @@
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mwangisthuo310-arch&show_icons=true&locale=en" alt="mwangisthuo310-arch" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mwangisthuo310-arch&" alt="peternjogu34" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mwangisthuo310-arch&" alt="mwangisthuo310-arch" /></p>
